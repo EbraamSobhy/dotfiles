@@ -144,3 +144,4 @@ export PATH="/usr/local/bin:$PATH"
 source <(ng completion script)
 export PATH="$HOME/.local/bin:$PATH"
 eval "$(~/.local/bin/mise activate)"
+export PATH="$PATH:/home/pero/go/bin"
